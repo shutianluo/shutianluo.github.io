@@ -34,7 +34,7 @@ My research interests lie broadly in AI systems, cloud computing, and distribute
 
 <!-- , advised by Prof. [Chengzhong Xu](https://www.fst.um.edu.mo/personal/czxu/) and working closely with Prof. [Huanle Xu](https://www.fst.um.edu.mo/personal/huanlexu/). -->
 
-> **I am recruiting 2–3 self-motivated Ph.D. students for Fall 2027.** Prospective students interested in AI systems, AI infrastructure and distributed systems are encouraged to get in touch.
+> **I am recruiting 2–3 self-motivated Ph.D. students for Fall 2027, as well as postdoctoral researchers and research assistants.** Candidates interested in AI systems, AI infrastructure, distributed systems, and physical AI systems are encouraged to get in touch.
 
 
 <!-- His research lies at the intersection of AI infrastructure, distributed systems, and computer architecture, with a focus on building efficient systems and infrastructure for large language model (LLM).
